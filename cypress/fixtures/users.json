@@ -1,0 +1,18 @@
+{
+  "valid": {
+    "email": "superadmin@ilmiya.local",
+    "password": "Password123!"
+  },
+  "invalid": {
+    "email": "admin@ilmiya.edu",
+    "password": "wrong-password"
+  },
+  "empty": {
+    "email": "",
+    "password": ""
+  },
+  "malformed": {
+    "email": "not-an-email",
+    "password": "Password123!"
+  }
+}
